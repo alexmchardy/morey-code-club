@@ -57,7 +57,3 @@ A self-contained times-tables quiz game with a retro neon aesthetic (dark mode b
 - Self-contained HTML files — styles and scripts inline, matching the rest of the site
 - Retro pixel-font aesthetic with a light/dark theme toggle, consistent with other Morey Code Club projects
 - Keep new math apps approachable for elementary/middle school students — see the root [AGENTS.md](../AGENTS.md) for site-wide conventions and deployment
-
-## Adding to the Hub
-
-When adding a new math app here, add a project card in `../2026/index.html` per the root AGENTS.md conventions.

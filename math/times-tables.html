@@ -1057,6 +1057,7 @@
       </div>
 
       <button class="start-btn" id="startBtn" disabled>GO!</button>
+      <button class="shortcut-btn" id="viewStatsBtn" type="button" style="margin: 8px auto 0; display:block;">View stats</button>
 
       <div class="collapsible" id="tablesCollapsible">
         <button class="collapsible-toggle" id="tablesToggle" type="button">
@@ -1417,6 +1418,7 @@
     const resultsScreen = document.getElementById('resultsScreen');
     const tableGrid = document.getElementById('tableGrid');
     const startBtn = document.getElementById('startBtn');
+    const viewStatsBtn = document.getElementById('viewStatsBtn');
     const manualGoBtn = document.getElementById('manualGoBtn');
     const modeConfig = document.getElementById('modeConfig');
     const countConfig = document.getElementById('countConfig');
@@ -1762,6 +1764,11 @@
 
       showScreen(practiceScreen);
       showQuestion();
+    });
+
+    viewStatsBtn.addEventListener('click', () => {
+      showScreen(resultsScreen);
+      renderResults();
     });
 
     manualGoBtn.addEventListener('click', () => {

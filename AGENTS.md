@@ -4,11 +4,11 @@ A coding education portal for a school code club, hosted on GitHub Pages at **mc
 
 ## Project Overview
 
-Central hub that links to interactive games and coding projects for club members. Projects are organized by year (2025, 2026). The site has a retro/gaming aesthetic.
+Central hub that links to interactive games and coding projects for club members. Projects are organized by club (Morey, Teller) and then by year. The site has a retro/gaming aesthetic.
 
-- `index.html` redirects to the current year (`2026/`)
-- Each year has its own `index.html` hub with project cards
-- `tinylink.html` and TinyURL `https://tinyurl.com/m-codeclub` are used for easy student access
+- `index.html` lists each club with links to its year pages
+- Each club year has its own `page/<club>/<year>/index.html` hub
+- `tinylink.html` and TinyURL `https://tinyurl.com/mycodeclub` are used for easy access by students to the current active club
 
 ## Tech Stack
 
@@ -22,9 +22,10 @@ Central hub that links to interactive games and coding projects for club members
 
 ```
 /
-├── index.html              # Redirects to 2026/
-├── 2026/index.html         # Current year hub (project cards, QR code)
-├── 2025/index.html         # Previous year archive
+├── index.html              # Landing page linking to each club's year pages
+├── page/morey/2026/index.html   # Morey current year hub (project cards, QR code)
+├── page/morey/2025/index.html   # Morey previous year archive
+├── page/teller/2026/index.html  # Teller current year hub
 ├── kookie-klicker/         # Cookie clicker game
 ├── m-dash/                 # Typing/coding game with CodeMirror editor
 ├── taco-cat-goat-cheese-pizza/  # 4-level progression game (Code.org AppLab)
@@ -213,7 +214,7 @@ Add new projects to the manifest in `python-playground/projects/index.js`.
 - Self-contained HTML files — styles and scripts are often inline or in the same directory
 - Card-based UI for project listings (see `assets/css/cards.css`)
 - New projects get their own subdirectory with a self-contained HTML file
-- When adding a project to the hub, add a card in `2026/index.html`
+- When adding a project to the hub, add a card in `page/morey/2026/index.html`
 - Games use a retro pixel font aesthetic — keep new additions consistent
 
 ## Deployment
